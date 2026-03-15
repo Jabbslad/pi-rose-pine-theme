@@ -1,0 +1,10 @@
+{
+	"name": "pi-rose-pine-theme",
+	"version": "1.0.0",
+	"description": "Rosé Pine theme for pi coding agent",
+	"keywords": ["pi-package"],
+	"license": "MIT",
+	"pi": {
+		"themes": ["./themes"]
+	}
+}
